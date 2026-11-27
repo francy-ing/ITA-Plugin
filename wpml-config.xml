@@ -1,0 +1,17 @@
+<wpml-config>
+	<!-- I prodotti iscritti sono dati dell'azienda, non contenuti del sito: una sola versione, mai tradotta. -->
+	<custom-types>
+		<custom-type translate="0">ita_entry</custom-type>
+	</custom-types>
+	<!-- Categorie e sottocategorie si traducono (nome in inglese), ma restano lo stesso elemento.
+	     translate="2": se manca la traduzione si mostra l'italiano, così il modulo in inglese non resta mai vuoto. -->
+	<taxonomies>
+		<taxonomy translate="2">ita_category</taxonomy>
+	</taxonomies>
+	<!-- Il flag "soggetta a vincoli" vale per tutte le lingue: si copia dalla categoria originale. -->
+	<custom-term-fields>
+		<custom-term-field action="copy">ita_restricted</custom-term-field>
+		<custom-term-field action="copy">ita_constraint</custom-term-field>
+		<custom-term-field action="copy">ita_order</custom-term-field>
+	</custom-term-fields>
+</wpml-config>

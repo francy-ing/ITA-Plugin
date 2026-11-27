@@ -1,0 +1,358 @@
+# Categorie ITA 2028 (elenco ricevuto il 14 novembre 2026).
+# Formato: "N. Categoria" poi una riga per sottocategoria che inizia con "•" o "-".
+# In fondo alla riga il vincolo di provenienza (regolamento art. 4): [animale] (controlli veterinari),
+# [vegetale] (controlli fitosanitari), [verifica-animale] / [verifica-vegetale] (domanda specifica all'azienda).
+# Su una categoria vale per tutte le sue sottocategorie. PROPOSTA da confermare con Simone (aggiornata il 26 nov 2026).
+
+1. Acque
+• Acque minerali naturali non gassate
+• Acque minerali naturalmente gassate / effervescenti naturali
+• Acque minerali rinforzate con gas della sorgente
+• Acque minerali addizionate di anidride carbonica
+• Acque potabili confezionate non gassate
+• Acque potabili confezionate gassate
+• Altre acque
+
+2. Bevande analcoliche
+• Succhi
+• Nettari
+• Bevande non carbonate a base frutta
+• Cole e altre bevande gassate
+• Energy drink
+• Bevande vegetali
+• Bevande fermentate analcoliche, escluse birre e vini
+• Altre bevande analcoliche
+
+3. Caffè
+• Caffè in grani
+• Caffè macinato
+• Caffè in cialde e capsule
+• Caffè solubile / istantaneo
+• Altri prodotti a base caffè
+
+4. Tè, tisane e bevande calde
+• Tè in foglie
+• Tè in bustina
+• Tisane e infusi
+• Bevande a base cacao
+• Altre bevande calde
+
+5. Birra
+• Chiare a bassa fermentazione
+• Ambrate e scure a bassa fermentazione
+• Chiare ad alta fermentazione
+• Ambrate e scure ad alta fermentazione
+• Luppolate
+• Fermentazioni spontanee, acide e miste
+• Barley Wine e birre affinate in botte
+• Birre low alcohol
+• Birre analcoliche e dealcolate
+• Altre birre
+
+6. Sidro e Perry
+• Sidro tradizionale
+• Sidro moderno
+• Sidro forte / Ice Cider
+• Sidro speciale, aromatizzato o con altra frutta
+• Perry
+• Altri sidri e perry
+
+7. Idromele [verifica-animale]
+• Idromele tradizionale
+• Idromele con frutta
+• Idromele speziato / alle erbe
+• Idromele speciale
+
+8. Sake
+• Futsu-shu
+• Junmai e Honjozo
+• Ginjo e Junmai Ginjo
+• Daiginjo e Junmai Daiginjo
+• Altri Sake
+
+9. Vino
+• Vini liquorosi
+• Passiti e vendemmie tardive
+• Vini dolci a bassa gradazione, Moscato e analoghi
+• Spumanti Metodo Classico
+• Spumanti Metodo Charmat
+• Vini analcolici e dealcolati
+
+10. Gin, Genever e distillati al ginepro
+• Genever / Dutch Gin
+• Compound Gin
+• Distilled Gin
+• London Dry Gin
+• Old Tom Gin
+• Contemporary / New Western Gin
+• Navy Strength Gin
+• Gin affinati o invecchiati in botte
+• Sloe Gin
+• Altri Gin e distillati al ginepro
+
+11. Vodka
+• Vodka neutra
+• Vodka aromatizzata
+
+12. Rum
+• Rum da melassa bianco / non invecchiato
+• Rum da melassa invecchiato
+• Rum da succo fresco di canna bianco / non invecchiato
+• Rum da succo fresco di canna invecchiato
+• Spiced Rum e Rhum arrangé
+• Altri prodotti a base Rum
+
+13. Whisky / Whiskey
+• Single Malt
+• Single Grain
+• Blended Malt
+• Blended Grain
+• Blended Whisky / Whiskey
+• Single Cask
+• Acquaviti di cereali
+• Altri Whisky / Whiskey
+
+14. Brandy e acquaviti
+• Brandy
+• Acquaviti di vino
+• Acquavite di vinaccia bianca
+• Acquavite di vinaccia invecchiata
+• Acquavite di vinaccia aromatizzata
+• Acquaviti di frutta
+• Altre acquaviti
+
+15. Distillati di agave
+• Tequila bianca
+• Tequila invecchiata
+• Mezcal bianco
+• Mezcal invecchiato
+• Altri distillati di agave bianchi
+• Altri distillati di agave invecchiati
+
+16. Liquori, amari e altre bevande alcoliche
+• Liquori
+• Creme di liquore
+• Amari
+• Bitter
+• Amari affinati / invecchiati
+• Cocktail e bevande alcoliche ready-to-drink
+• Altri distillati e liquori
+
+17. Pane e prodotti da forno salati
+• Pane
+• Piadine e pani azzimi
+• Focacce e basi pizza
+• Cracker e prodotti da forno salati
+• Altri prodotti da forno salati
+
+18. Biscotteria, pasticceria e prodotti da forno dolci
+• Biscotti
+• Torte
+• Pasticceria e prodotti dolci da forno
+• Lievitati dolci
+• Altri prodotti da forno dolci
+
+19. Cioccolato
+• Cioccolato al latte
+• Gianduia
+• Cioccolato fondente
+• Cioccolato extra fondente, almeno 70% cacao
+• Cioccolato bianco
+• Cioccolato rosa
+• Cioccolato aromatizzato e/o con inclusioni
+• Praline e cioccolatini
+• Creme dolci spalmabili a base cacao
+• Altri cioccolati
+
+20. Confetteria e prodotti dolci
+• Caramelle e confetteria
+• Torrone
+• Creme dolci spalmabili
+• Confetture e marmellate
+• Altri prodotti dolci
+
+21. Formaggi [animale]
+• Formaggi freschi
+• Formaggi a pasta molle
+• Formaggi a pasta semidura
+• Formaggi a pasta dura e molto dura
+• Formaggi erborinati
+• Formaggi a pasta filata
+• Altri formaggi
+
+22. Latte, yogurt, burro e uova [animale]
+• Yogurt, Kefir e Skyr
+• Altri latticini fermentati
+• Latte
+• Latte aromatizzato
+• Panna
+• Burro
+• Burro aromatizzato
+• Burro chiarificato e ghee
+• Dessert lattiero-caseari
+• Uova e prodotti a base uovo
+• Altri prodotti lattiero-caseari
+
+23. Salumi e insaccati [animale]
+• Pezzi anatomici stagionati
+• Insaccati stagionati
+• Pezzi anatomici cotti
+• Insaccati cotti
+• Salsicce e preparazioni fresche
+• Carni essiccate
+• Altri salumi e insaccati
+
+24. Carne e prodotti di carne [animale]
+• Carne bovina fresca confezionata
+• Carne suina fresca confezionata
+• Carne ovina e caprina fresca confezionata
+• Carne avicola fresca confezionata
+• Altre carni fresche confezionate
+• Conserve di carne
+• Paté e terrine
+• Altri prodotti di carne
+
+25. Pesce e prodotti ittici [animale]
+• Pesce fresco di mare
+• Pesce fresco d'acqua dolce
+• Pesce affumicato a freddo
+• Pesce affumicato a caldo
+• Pesce conservato in olio
+• Pesce conservato in salamoia
+• Pesce sotto sale ed essiccato
+• Molluschi
+• Crostacei
+• Uova di pesce
+• Preparazioni a base di pesce
+• Altri prodotti ittici
+
+26. Frutta e prodotti a base frutta
+• Frutta fresca confezionata [vegetale]
+• Frutta conservata al naturale
+• Frutta sciroppata / cotta
+• Frutta surgelata
+• Altre conserve e preparazioni di frutta
+
+27. Verdura e prodotti vegetali
+• Verdura fresca confezionata [vegetale]
+• Verdure conservate al naturale
+• Verdure sott'olio
+• Verdure surgelate
+• Sottaceti
+• Olive
+• Capperi
+• Prodotti a base di pomodoro
+• Vegetali fermentati
+• Altri prodotti vegetali
+
+28. Legumi e funghi
+• Legumi secchi
+• Legumi cotti / conservati
+• Funghi freschi [vegetale]
+• Funghi conservati
+• Funghi essiccati
+• Altri prodotti a base di legumi o funghi
+
+29. Pasta, riso e gnocchi
+• Pasta secca
+• Pasta fresca
+• Pasta speciale / aromatizzata
+• Pasta ripiena [animale]
+• Riso
+• Preparazioni a base riso
+• Cous cous
+• Gnocchi
+• Altri prodotti analoghi
+
+30. Cereali, farine e preparati
+• Cereali in chicco [vegetale]
+• Cereali da colazione
+• Muesli e granola
+• Polenta
+• Farine di frumento
+• Farine di altri cereali
+• Farine di legumi e altre materie prime
+• Miscele e preparati per panificazione e pasticceria
+• Altri prodotti a base di cereali e farine
+
+31. Oli alimentari
+• Olio extravergine di oliva
+• Olio di oliva
+• Olio di sansa di oliva
+• Oli a base di oliva aromatizzati
+• Oli di semi
+• Oli da frutta a guscio
+• Altri oli aromatizzati
+• Altri oli alimentari
+
+32. Aceti
+• Aceti di vino
+• Aceti da altre materie prime
+• Aceti affinati / invecchiati
+• Condimenti a base di aceto e mosto
+• Altri aceti
+
+33. Salse, pesti e condimenti
+• Salse a base pomodoro
+• Salse emulsionate [verifica-animale]
+• Salse piccanti
+• Salse fermentate
+• Dressing
+• Pesti
+• Senape
+• Creme, dip e spalmabili salati
+• Altre salse e condimenti
+
+34. Sale, erbe e spezie
+• Sale
+• Sali aromatizzati
+• Erbe aromatiche singole
+• Miscele di erbe aromatiche
+• Spezie singole
+• Miscele di spezie
+• Mix e condimenti
+• Altri prodotti per condimento
+
+35. Snack, frutta a guscio e semi
+• Frutta a guscio naturale [vegetale]
+• Frutta a guscio tostata / aromatizzata
+• Semi naturali [vegetale]
+• Semi tostati / aromatizzati
+• Frutta essiccata
+• Chips di patate
+• Chips vegetali
+• Altre chips
+• Popcorn
+• Snack di cereali
+• Snack di legumi
+• Altri snack
+
+36. Piatti pronti e gastronomia
+• Piatti pronti a base pasta, riso o cereali
+• Piatti pronti a base carne [animale]
+• Piatti pronti a base pesce [animale]
+• Piatti pronti a base vegetale
+• Zuppe e minestre
+• Brodi e fondi [animale]
+• Gastronomia salata
+• Altre preparazioni gastronomiche
+
+37. Prodotti surgelati e dessert freddi
+• Prodotti salati surgelati
+• Gelati a base latte [animale]
+• Gelati a base vegetale
+• Sorbetti
+• Dessert surgelati [verifica-animale]
+• Altri prodotti surgelati
+
+38. Zuccheri, sciroppi e dolcificanti alimentari
+• Zucchero bianco
+• Zucchero di canna
+• Zuccheri integrali e non raffinati
+• Sciroppo d'acero
+• Melassa
+• Sciroppi dolcificanti da altre materie prime
+• Altri zuccheri e dolcificanti alimentari
+
+39. Altri prodotti alimentari
+• Altri prodotti alimentari confezionati

@@ -1,0 +1,47 @@
+.ita-form fieldset { border: 1px solid var(--awb-color3); border-radius: 4px; margin: 0 0 24px; padding: 16px 20px; }
+.ita-form legend { padding: 0 8px; font-weight: 600; color: var(--awb-color7); }
+.ita-field { margin: 0 0 16px; }
+.ita-field label { display: block; margin-bottom: 4px; font-weight: 500; }
+.ita-field input[type="text"], .ita-field input[type="email"], .ita-field input[type="tel"], .ita-field input[type="password"],
+.ita-field input[type="file"], .ita-field select, .ita-field textarea { width: 100%; max-width: 100%; box-sizing: border-box; }
+.ita-checkbox label { font-weight: 400; }
+.ita-hint { margin: 4px 0 0; font-size: 14px; color: var(--awb-color5); }
+.ita-error { margin: 4px 0 0; padding-left: 10px; border-left: 3px solid var(--awb-color4); color: var(--awb-color8); font-weight: 500; }
+.ita-notice { margin: 0 0 16px; padding-left: 10px; border-left: 3px solid var(--awb-color7); color: var(--awb-color8); }
+.ita-art4 { margin: 8px 0 16px; padding: 12px 16px; border-left: 4px solid var(--awb-color4); background: var(--awb-color2); color: var(--awb-color8); }
+.ita-art4 p { margin: 0 0 8px; }
+.ita-art4 p:last-child { margin-bottom: 0; }
+.ita-art4[hidden], .ita-cond[hidden], #ita-eu-questions[hidden] { display: none; }
+.ita-hp { position: absolute; left: -9999px; height: 0; overflow: hidden; }
+.ita-table { width: 100%; border-collapse: collapse; margin: 0 0 24px; }
+.ita-table th, .ita-table td { padding: 10px 12px; text-align: left; border-bottom: 1px solid var(--awb-color3); }
+.ita-hidden { display: none !important; }
+.ita-table .ita-total th, .ita-table .ita-total td { font-weight: 700; border-top: 2px solid var(--awb-color3); }
+.ita-inline-form { margin: 0 0 8px; }
+.ita-link-button { background: none; border: 0; padding: 0; color: inherit; text-decoration: underline; cursor: pointer; font: inherit; }
+.ita-photo-thumb { display: block; object-fit: cover; border: 1px solid var(--awb-color3); border-radius: 4px; }
+.ita-table td .ita-hint, .ita-table td .ita-error { margin: 0; }
+.ita-error-summary { margin: 0 0 24px; padding: 16px 20px; border-left: 4px solid var(--awb-color4); background: var(--awb-color1); color: var(--awb-color8); }
+.ita-error-summary:focus { outline: 2px solid var(--awb-color7); outline-offset: 2px; }
+.ita-error-summary ul { margin: 8px 0 0; padding-left: 20px; }
+.ita-error-summary a { color: inherit; text-decoration: underline; font-weight: 600; }
+.ita-checklist { list-style: none; margin: 8px 0 0; padding: 0; font-size: 14px; }
+.ita-checklist li, .ita-checklist-line { margin: 2px 0; padding-left: 22px; position: relative; color: var(--awb-color5); font-size: 14px; }
+.ita-checklist li::before, .ita-checklist-line::before { content: "○"; position: absolute; left: 0; }
+.ita-checklist .is-ok, .ita-checklist-line.is-ok { color: var(--awb-color7); }
+.ita-checklist .is-ok::before, .ita-checklist-line.is-ok::before { content: "✓"; font-weight: 700; }
+.ita-checklist .is-ko::before { content: "○"; }
+.ita-checklist-line.is-ko { color: var(--awb-color8); font-weight: 500; }
+.ita-checklist-line.is-ko::before { content: "✕"; }
+.ita-checklist-line:empty { display: none; }
+.ita-show-password { display: inline-block; margin-top: 8px; font-weight: 400; font-size: 14px; }
+#ita-registration { scroll-margin-top: 120px; }
+.ita-ship-sheet { border: 1px solid var(--awb-color3); border-radius: 4px; padding: 24px; background: var(--awb-color1); }
+.ita-ship-title { margin: 0 0 8px; font-weight: 600; color: var(--awb-color7); }
+.ita-ship-code { margin: 0 0 16px; font-size: 40px; line-height: 1.1; font-weight: 700; letter-spacing: .04em; color: var(--awb-color8); }
+@media print {
+	.woocommerce-account .fusion-tb-header, .woocommerce-account .fusion-tb-footer, .woocommerce-account .woocommerce-MyAccount-navigation,
+	.woocommerce-account #wpadminbar, .ita-no-print { display: none !important; }
+	.woocommerce-account .woocommerce-MyAccount-content { width: 100% !important; float: none !important; }
+	.ita-ship-sheet { border: 0; padding: 0; }
+}
